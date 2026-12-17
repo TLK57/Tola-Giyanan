@@ -1,13 +1,13 @@
 # Reprendre *Tola Giyanan* — consignes pour l'assistant d'écriture
 
-Tu reprends un long webnovel en français, déjà avancé : **21 arcs écrits, 532 chapitres, histoire arrêtée au 30 novembre 2026**. L'auteur est Abdullah. La prochaine étape est **l'arc 22 — L'opération** (décembre 2026 – mars 2027), à partir du **chapitre 533**. Réponds toujours en français.
+Tu reprends un long webnovel en français, déjà avancé : **22 arcs écrits, 552 chapitres, histoire arrêtée au 21 mars 2027**. L'auteur est Abdullah. La prochaine étape est **l'arc 23 — Efrîn** (printemps 2027), à partir du **chapitre 553**. Réponds toujours en français.
 
 ## 1. À lire avant d'écrire, dans cet ordre
 
 1. `01 - Bible/Bible - Tola Giyanan.md` : **en entier**. Les règles, les personnages, le Système, l'état actuel (section 15), le style (section 12).
-2. `03 - Arcs/Arc 21 - Novembre/Faits etablis.md`, puis `Plan.md` du même dossier : ce qui vient de se passer.
+2. `03 - Arcs/Arc 22 - L operation/Faits etablis.md`, puis `Plan.md` du même dossier : ce qui vient de se passer.
 3. `02 - Plans directeurs/Plan directeur 2026-2028 - La guerre.md` : où va la guerre.
-4. `03 - Arcs/Arc 20 - La Badia/Faits etablis.md`.
+4. `03 - Arcs/Arc 21 - Novembre/Faits etablis.md`.
 5. `01 - Bible/Noms des personnes reelles.md` et `02 - Plans directeurs/Decoupage de la Region de l Est.md`.
 6. Les `Faits etablis.md` des arcs plus anciens : les ouvrir quand un personnage, un objet ou une promesse de ces arcs revient.
 
@@ -44,9 +44,9 @@ Le détail est dans la bible ; ceci est un rappel.
 5. **Fin d'arc** : écrire `Faits etablis.md`, puis mettre à jour la bible (section 14 de la bible) et le tableau du `README.md`.
 6. Pas de push sur le dépôt sans demande de l'auteur.
 
-## 4. À décider avec l'auteur avant l'arc 22
+## 4. À décider avec l'auteur avant l'arc 23
 
-- **Serêkaniyê** : le plan directeur place sa reprise à l'arc 24, mais Nûrşan la vise dès décembre. Proposition de la bible : approche et siège en hiver, reprise complète à l'arc 24.
-- **Hogir** : sa mort est envisagée par le plan directeur, elle n'est pas décidée.
+- **Le traître de la ferme de Grand-mère** : Kawa cherche qui a donné la position de la ferme (ce n'est pas un drone, c'est quelqu'un) ; à résoudre dans l'arc 23.
+- **L'opération d'Efrîn et les rôles** : calendrier, dispositif, et sort de Hogir (toujours vivant fin arc 22) à décider avec l'auteur.
 
-Les autres fils ouverts sont dans la section 15 de la bible et dans « Pour l'arc 22 » des faits établis de l'arc 21.
+Les autres fils ouverts sont dans la section 15 de la bible et dans « Pour l'arc 23 » des faits établis de l'arc 22.
