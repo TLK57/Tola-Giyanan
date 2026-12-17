@@ -2,11 +2,16 @@
 
 Webnovel en français. Abdullah Ali, Kurde de Syrie mort en France en novembre 2026, se réveille le 22 septembre 2014 dans son corps de 12 ans, face à Kobanê assiégée. Sous le nom de **Bêwar Kobanî**, il construit en secret une armée d'âmes ressuscitées grâce au **Système Heval**, puis prend la tête des Kurdes de Syrie.
 
-**État : 19 arcs écrits, 500 chapitres (jusqu'au 31 août 2026 dans l'histoire).**
+**État : 21 arcs écrits, 532 chapitres (jusqu'au 30 novembre 2026 dans l'histoire). Prochain : arc 22, chapitre 533.**
+
+**Pour reprendre l'écriture avec une IA : commencer par [GEMINI.md](GEMINI.md).**
+
+*Les dossiers `Chapitres/` sont encore vides : le dépôt contient la bible, les plans et les faits établis, pas le texte des chapitres.*
 
 ## Organisation du dépôt
 
 ```
+GEMINI.md                consignes pour reprendre l'écriture
 01 - Bible/               la bible de référence et les noms des personnes réelles
 02 - Plans directeurs/    les plans d'ensemble (2021-2026, la guerre 2026-2028) et le découpage de la Région de l'Est
 03 - Arcs/
@@ -47,7 +52,9 @@ Webnovel en français. Abdullah Ali, Kurde de Syrie mort en France en novembre 2
 | 17 | [Le printemps de l'Euphrate](<03 - Arcs/Arc 17 - Le printemps de l Euphrate/>) | 449-466 |
 | 18 | [La rive ouest](<03 - Arcs/Arc 18 - La rive ouest/>) | 467-484 |
 | 19 | [Le ciel d'Ankara](<03 - Arcs/Arc 19 - Le ciel d Ankara/>) | 485-500 |
-| 20 | La Badia *(à écrire)* | — |
+| 20 | [La Badia](<03 - Arcs/Arc 20 - La Badia/>) | 501-516 |
+| 21 | [Novembre](<03 - Arcs/Arc 21 - Novembre/>) | 517-532 |
+| 22 | L'opération *(à écrire)* | 533- |
 
 ## Règles d'écriture (résumé)
 
