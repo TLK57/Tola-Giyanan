@@ -2,11 +2,11 @@
 
 Webnovel en français. Abdullah Ali, Kurde de Syrie mort en France en novembre 2026, se réveille le 22 septembre 2014 dans son corps de 12 ans, face à Kobanê assiégée. Sous le nom de **Bêwar Kobanî**, il construit en secret une armée d'âmes ressuscitées grâce au **Système Heval**, puis prend la tête des Kurdes de Syrie.
 
-**État : 22 arcs écrits, 552 chapitres (jusqu'au 21 mars 2027 dans l'histoire). Prochain : arc 23 — Efrîn, chapitre 553.**
+**État : 24 arcs écrits, 592 chapitres (jusqu'au 18 septembre 2027 dans l'histoire). Prochain : arc 25 — L'étau, chapitre 593.**
 
 **Pour reprendre l'écriture avec une IA : commencer par [GEMINI.md](GEMINI.md).**
 
-*Les dossiers `Chapitres/` des arcs 1 à 21 sont encore vides ; celui de l'arc 22 contient les chapitres 533 à 552 (Word, PDF et arc complet).*
+*Copie sur PC : les chapitres 528 à 532 sont dans `03 - Arcs/Arc 21 - Novembre/Chapitres/`. Le texte des autres chapitres n'est pas ici.*
 
 ## Organisation du dépôt
 
@@ -55,11 +55,13 @@ GEMINI.md                consignes pour reprendre l'écriture
 | 20 | [La Badia](<03 - Arcs/Arc 20 - La Badia/>) | 501-516 |
 | 21 | [Novembre](<03 - Arcs/Arc 21 - Novembre/>) | 517-532 |
 | 22 | [L'opération](<03 - Arcs/Arc 22 - L operation/>) | 533-552 |
-| 23 | Efrîn *(à écrire)* | 553- |
+| 23 | [Efrîn](<03 - Arcs/Arc 23 - Efrin/>) | 553-572 |
+| 24 | [Serêkaniyê](<03 - Arcs/Arc 24 - Serekaniye/>) | 573-592 |
+| 25 | L'étau *(à écrire)* | 593- |
 
 ## Règles d'écriture (résumé)
 
 - Première personne (Bêwar), passé composé et imparfait ; rythme lent, scène par scène.
 - Bêwar chante, danse, taquine et rit, même en pleine guerre.
-- Un chapitre = un fichier Word (`Chapitre NNN - Titre.docx`) + une copie PDF.
+- Un chapitre = un fichier PDF (`Chapitre NNN - Titre.pdf`) ; à la fin d'un arc, un PDF complet de l'arc.
 - À la fin de chaque arc : écrire `Faits etablis.md` et mettre la bible à jour.
